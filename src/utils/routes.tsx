@@ -1,0 +1,18 @@
+export const routes = {
+  home: "/",
+  auth: "/auth",
+  login: "/auth/login",
+  branch: "/auth/branch",
+  forget_password: "/auth/forget-password",
+  reset_password: "/auth/reset-password",
+  dashboard: "/dashboard",
+  company_branch: "/dashboard/branch",
+  customer: "/dashboard/customer",
+  dynamic_customer: "/dashboard/customer/:customerId",
+  order: "/dashboard/order",
+  dynamic_order: "/dashboard/order/:orderId",
+  employee: "/dashboard/employee",
+  message: "/dashboard/message",
+  invoice: "/dashboard/invoice",
+  notFound: "*",
+};

@@ -1,0 +1,33 @@
+import React from "react";
+import { useForm } from "react-hook-form";
+import ImageUpload from "@/components/ImageUpload";
+
+type FormValues = {
+  fabricImage: FileList;
+  styleImage: FileList;
+};
+
+export default function OrderForm() {
+  const { register, handleSubmit } = useForm<FormValues>();
+
+  const onSubmit = (data: FormValues) => {
+    console.log("Submitted:", {
+      fabricImage: data.fabricImage?.[0],
+      styleImage: data.styleImage?.[0],
+    });
+  };
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)} className="space-y-6 max-w-md mx-auto">
+      <ImageUpload id="fabricImage" label="Fabric Image" register={register} />
+      <ImageUpload id="styleImage" label="Style Image" register={register} />
+
+      <button
+        type="submit"
+        className="px-6 py-2 bg-green-600 text-white rounded-md shadow hover:bg-green-700 transition-colors"
+      >
+        Submit
+      </button>
+    </form>
+  );
+}

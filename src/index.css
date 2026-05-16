@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+.text-header {
+  @apply text-lg sm:text-2xl lg:text-4xl font-extrabold bg-linear-to-r from-[#ECCB10] to-[#0966BD] bg-clip-text text-transparent;
+}
+.text-subhead {
+  @apply text-lg sm:text-xl lg:text-2xl font-bold bg-linear-to-r from-[#ECCB10] to-[#0966BD] bg-clip-text text-transparent;
+}
+.text-normal {
+  @apply text-lg font-bold bg-linear-to-r from-[#ECCB10] to-50% to-[#0966BD] bg-clip-text text-transparent;
+}
+.text-primary {
+  @apply text-lg font-bold text-[#3692e9] dark:text-slate-300;
+}
+.text-secondary {
+  @apply text-lg font-bold bg-linear-to-r from-[#0966BD] to-[#ECCB10] bg-clip-text text-transparent dark:text-slate-300;
+}
+.glass-bg {
+  @apply bg-white/10 backdrop-blur-[2px] rounded-xl border border-white/40 before:content-[''] before:absolute before:inset-0 before:rounded-2xl before:border-white/20 p-5 dark:border-blue-400;
+}
+.btn-primary {
+  @apply bg-[#ECCB10] text-[#0966BD] p-2 max-w-svw sm:w-sm rounded-md m-2 hover:uppercase hover:bg-amber-400;
+}
+.btn-primary-sm {
+  @apply bg-[#ECCB10] text-[#0966BD] px-4 py-1 sm:p-1 w-fit sm:w-36 rounded-md hover:uppercase hover:bg-amber-400 dark:bg-[#0966BD] dark:text-slate-300 dark:hover:bg-blue-600;
+}
+.btn-secondary-sm {
+  @apply bg-gray-300 text-slate-700 px-4 py-1 sm:p-1 w-fit sm:w-36 rounded-md hover:uppercase hover:bg-gray-400 dark:text-blue-500;
+}
+.form-field {
+  @apply flex flex-col sm:flex-row justify-between gap-y-2 gap-x-1 rounded-md border border-[#0966BD] hover:border-[#ECCB10] p-2 sm:w-full;
+}
+.form-label {
+  @apply text-sm md:text-base dark:font-bold dark:text-base bg-linear-to-r from-[#0966BD] to-[#ECCB10] bg-clip-text text-transparent dark:text-slate-300 text-nowrap capitalize;
+}
+input {
+  @apply outline-none dark:text-slate-300 max-w-svw text-sm sm:text-base;
+}
+button {
+  @apply hover:cursor-pointer;
+}
