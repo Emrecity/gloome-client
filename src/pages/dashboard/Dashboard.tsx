@@ -72,17 +72,23 @@ const Dashboard = () => {
               >
                 Invoice
               </NavLink>
-              {/* <NavLink
-                to={routes.message}
-                onClick={() => setActiveNav(routes.message)}
-                className={`${activeNav == routes.message && "text-normal animate-bounce"}`}
+              <NavLink
+                to={routes.report}
+                onClick={() => setActiveNav(routes.report)}
+                className={`${activeNav == routes.report && "text-normal animate-bounce"}`}
               >
-                Message
-              </NavLink> */}
+                Report
+              </NavLink>
             </aside>
             <aside className="flex fixed bottom-3  flex-col gap-y-1 sm:gap-y-3 text-primary">
-              <NavLink to={routes.dashboard}>Account</NavLink>
-              <NavLink to={routes.customer}>Settings</NavLink>
+              <NavLink
+                to={routes.account}
+                onClick={() => setActiveNav(routes.account)}
+                className={`${activeNav == routes.account && "text-normal animate-bounce"}`}
+              >
+                Account
+              </NavLink>
+              {/* <NavLink to={routes.setting}>Settings</NavLink> */}
               <NavLink to={routes.home}>log out</NavLink>
             </aside>
           </section>

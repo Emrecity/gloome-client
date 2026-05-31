@@ -12,6 +12,9 @@ import Employee from "./pages/dashboard/employee/Employee";
 import Customer from "./pages/dashboard/customer/Customer";
 import Branch from "./pages/dashboard/branch/Branch";
 import Invoice from "./pages/dashboard/invoice/Invoice";
+import Account from "./pages/dashboard/account/Account";
+import Setting from "./pages/dashboard/setting/Setting";
+import Report from "./pages/dashboard/report/Report";
 
 const router = createBrowserRouter([
   {
@@ -39,7 +42,10 @@ const router = createBrowserRouter([
       { path: routes.dynamic_customer },
       { path: routes.employee, element: <Employee /> },
       { path: routes.invoice, element: <Invoice /> },
+      { path: routes.report, element: <Report /> },
       { path: routes.message },
+      { path: routes.account, element: <Account /> },
+      { path: routes.setting, element: <Setting /> },
     ],
   },
 ]);

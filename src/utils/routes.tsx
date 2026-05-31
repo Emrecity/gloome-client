@@ -14,5 +14,8 @@ export const routes = {
   employee: "/dashboard/employee",
   message: "/dashboard/message",
   invoice: "/dashboard/invoice",
+  report: "/dashboard/report",
+  account: "/dashboard/account",
+  setting: "/dashboard/setting",
   notFound: "*",
 };
